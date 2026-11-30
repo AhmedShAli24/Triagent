@@ -1,0 +1,14 @@
+{
+  "timestamp": "2026-11-27T21:45:00.000+0000",
+  "rule": {
+    "level": 10,
+    "description": "sshd: brute force trying to get access to the system. Non existent user.",
+    "id": "5712",
+    "groups": ["syslog", "sshd", "authentication_failures"]
+  },
+  "agent": {
+    "id": "001",
+    "name": "web-server-01"
+  },
+  "full_log": "Failed password for invalid user admin from 8.8.8.8 port 52314 ssh2"
+}
